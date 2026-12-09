@@ -38,8 +38,6 @@ My latest public project is [MicWright](https://github.com/Ryuu-x/MicWright), a 
 | [Basic-Spring-CRUD-app](https://github.com/Ryuu-x/Basic-Spring-CRUD-app) | Java | 7 Sep 2025 | None |
 
 - 14 Nov 2026: Released [v1.1.0-beta.1](https://github.com/Ryuu-x/MicWright/releases/tag/v1.1.0-beta.1) of [MicWright](https://github.com/Ryuu-x/MicWright)
-- 8 Nov 2026: Released [v1.0.0](https://github.com/Ryuu-x/MicWright/releases/tag/v1.0.0) of [MicWright](https://github.com/Ryuu-x/MicWright)
-- 6 Nov 2026: Made [MicWright](https://github.com/Ryuu-x/MicWright) public
 <!-- recent:end -->
 
 Elsewhere: [LinkedIn](https://www.linkedin.com/in/akarshja)
