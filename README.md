@@ -37,7 +37,7 @@ My latest public project is [MicWright](https://github.com/Ryuu-x/MicWright), a 
 | [RealTime-Chat-App](https://github.com/Ryuu-x/RealTime-Chat-App) | JavaScript | 8 Oct 2025 | None |
 | [Basic-Spring-CRUD-app](https://github.com/Ryuu-x/Basic-Spring-CRUD-app) | Java | 7 Sep 2025 | None |
 
-- 14 Nov 2026: Released [v1.1.0-beta.1](https://github.com/Ryuu-x/MicWright/releases/tag/v1.1.0-beta.1) of [MicWright](https://github.com/Ryuu-x/MicWright)
+- No releases or new projects in the last 90 days.
 <!-- recent:end -->
 
 Elsewhere: [LinkedIn](https://www.linkedin.com/in/akarshja)
